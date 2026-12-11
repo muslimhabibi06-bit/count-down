@@ -1,0 +1,6 @@
+{
+  "name": "Habibi — Release Countdown",
+  "description": "Atmospheric Islamic countdown timer with sound and Google Play release preview for Habibi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
